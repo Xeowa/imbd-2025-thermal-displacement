@@ -1,0 +1,17 @@
+{
+  "history_length": 200,
+  "stride": 100,
+  "d_model": 256,
+  "d_state": 32,
+  "layers": 6,
+  "expand": 2,
+  "dropout": 0.2,
+  "epochs": 200,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "weight_decay": 0.01,
+  "gradient_clip": 1.0,
+  "patience": 30,
+  "validation_ratio": 0.2,
+  "seed": 42
+}

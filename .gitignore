@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+*.egg-info/
+build/
+dist/
+
+# Organizer-provided industrial data and submissions
+data/
+outputs/
+submissions/
+*.csv
+*.xlsx
+*.zip
+*.pdf
+
+# Model artifacts
+*.pth
+*.pt
+
+# Local tooling
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "imbd-thermal-mamba"
+version = "1.0.0"
+description = "Mamba-inspired thermal displacement prediction for IMBD 2025"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy==2.1.2",
+  "pandas==2.3.2",
+  "scikit-learn==1.7.2",
+  "torch==2.5.1",
+]
+
+[project.scripts]
+thermal-mamba = "thermal_mamba.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
