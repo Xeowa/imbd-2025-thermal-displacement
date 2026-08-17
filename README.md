@@ -19,6 +19,14 @@ The faculty advisor suggested investigating Mamba-style sequence modeling; the s
 
 The RMSE above comes from the original window-level validation procedure. Because overlapping windows from the same source file could appear in both splits, it may be optimistic. This portfolio version changes validation to a deterministic **file-level split** and labels the historical value rather than presenting it as an official score.
 
+### Historical training trace
+
+![Historical preliminary-round training loss and validation RMSE](docs/assets/historical-training-curve.png)
+
+*Historical preliminary-round trace reproduced from the submitted team report. Training loss is Huber loss on standardized targets, whereas validation RMSE is reported in μm; the shared axis is useful for viewing trends, not comparing magnitudes. The curve is not an official leaderboard score or a result from the cleaned file-level split.*
+
+See [docs/results.md](docs/results.md) for the result provenance and interpretation boundary.
+
 ## Problem
 
 The organizer supplied 43 training CSV files and 13 test CSV files collected under different spindle speeds, feed rates, and temperature conditions. Each row contains time, 21 point sensors, three motor signals, and two target displacements. Test files expose the first 100 targets; the remaining `Disp.X` and `Disp.Z` values must be predicted.
@@ -55,6 +63,7 @@ The neural block is inspired by gated state-space sequence models, but it is **n
 ```text
 .
 ├── configs/default.json
+├── docs/assets/historical-training-curve.png
 ├── docs/methodology.md
 ├── docs/results.md
 ├── src/thermal_mamba/

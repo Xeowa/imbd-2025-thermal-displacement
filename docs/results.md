@@ -14,6 +14,10 @@ The submitted report recorded a best validation RMSE of:
 1.269709 μm
 ```
 
+![Historical preliminary-round training loss and validation RMSE](assets/historical-training-curve.png)
+
+This figure is the historical training trace included in the team's preliminary-round submission report. The blue curve is mean training Huber loss computed on standardized targets; the red curve is validation RMSE transformed back to the original displacement scale in μm. Because the quantities have different units and share one vertical axis, the figure should be read as evidence of optimization trends rather than as a direct comparison of their magnitudes.
+
 The reported learning curve decreased from approximately `17.50` at epoch 1 to its minimum near epoch 179 and remained near `1.30` through epoch 200.
 
 ## Interpretation boundary
