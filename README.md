@@ -2,6 +2,9 @@
 
 [![CI](https://github.com/Xeowa/imbd-2025-thermal-displacement/actions/workflows/ci.yml/badge.svg)](https://github.com/Xeowa/imbd-2025-thermal-displacement/actions/workflows/ci.yml)
 
+- **Competition:** IMBD 競賽（2025 全國智慧製造大數據分析競賽；教育部指導）
+- **Official website:** <https://imbd2025.thu.edu.tw/>
+
 A reproducibility-focused portfolio release for the preliminary round of the **2025 National Intelligent Manufacturing Big Data Analysis Competition (IMBD)**. The project predicts CNC lathe thermal displacement from multivariate sensor sequences using a compact, Mamba-inspired neural architecture.
 
 ## Result at a glance
